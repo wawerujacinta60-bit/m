@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="utf-8">
         <title>My Bio</title>
         <style>
             body{
@@ -28,17 +29,39 @@
             img{
                 border-radius: 10px;
             }
+            button{
+                position:fixed;
+                bottom:20px;/*distance from bottom*/
+                left:20px;/*distance from left*/
+                padding:10px 20px;
+                font-size: 1 rem;
+                border-radius:5px;
+                background-color:#4caf50;
+                color:white;
+                border:none;
+                cursor:pointer;
+            }
+            footer{
+                background:rgba(0,0,0,0.7);
+                text-align:center;
+                padding:15px 10px;
+                font-size: 0.9rem;
+            }
+            footer span{
+                color:#4caf50;
+                font-weight:bold;
+            }
         </style>
     </head>
     <body>
         
-        <img src="image2.jpeg" width="200" >
+        <img src="image2.jpeg" alt="a picture of jacinta" width="200" >
         <h1>About Me</h1>
 
         <table>
             <tr>
-                <th>field</th>
-                <th>details</th>
+                <th>Field</th>
+                <th>Details</th>
             </tr>
             <tr>
                 <td>Name</td>
@@ -62,5 +85,12 @@
                 <td>Bachelor of Science in Computer Technology</td>
             </tr>
         </table>
+        <button onclick="location.href='join%20us@MUST%20SANITATION.html'">
+            Go to Join Us Page
+        </button>
+        <footer>
+            &copy;<span>2025MUST SANITATION</span>All Rights Reserved 
+        </footer>
     </body>
+
 </html>
